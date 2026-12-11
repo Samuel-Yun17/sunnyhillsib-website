@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>8th Grade Pre-IB/Honors</title>
+<title>Pre-IB page mockup (editable)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:wght@400;600;700;800&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,600&display=swap" rel="stylesheet">
@@ -56,6 +56,46 @@
   .status .dot{flex:none;width:10px;height:10px;border-radius:50%;background:var(--gold-dk);margin-top:7px;}
   .status h3{font-weight:800;font-size:1rem;margin-bottom:4px;}
   .status p{color:var(--body);font-weight:500;font-size:0.94rem;}
+  .status p + p{margin-top:8px;}
+
+  .paths{display:grid;grid-template-columns:1fr 1fr;gap:18px;max-width:820px;margin:0 auto 44px;}
+  .path{border-radius:12px;padding:24px 26px;display:flex;flex-direction:column;align-items:flex-start;box-shadow:0 2px 10px rgba(0,0,0,0.06);}
+  .path.done{background:var(--white);border:2px solid var(--line);border-top:6px solid #2E7D32;}
+  .path.todo{background:#FFF8DC;border:2px solid var(--gold);border-top:6px solid var(--gold-dk);}
+  .path .ptag{display:inline-block;font-size:0.72rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;padding:4px 10px;border-radius:4px;margin-bottom:12px;}
+  .path.done .ptag{background:#E8F5E9;color:#1B5E20;}
+  .path.todo .ptag{background:var(--ink);color:var(--gold);}
+  .path h3{font-weight:800;font-size:1.3rem;margin-bottom:10px;}
+  .path p{font-weight:500;font-size:0.95rem;color:var(--body);margin-bottom:16px;}
+  .path ul.groups{margin:0 0 18px;padding-left:20px;font-size:0.95rem;}
+  .path ul.groups li{font-weight:500;margin:6px 0;color:var(--body);}
+  .path ul.groups li b{color:var(--ink);}
+  .path ul.groups li::marker{color:var(--gold-dk);font-weight:800;}
+  .nextsteps{max-width:820px;margin:0 auto 18px;padding:28px 30px;}
+  .nextsteps h3{font-size:1.5rem;}
+  ol.steps{margin:4px 0 22px;padding-left:0;list-style:none;counter-reset:st;}
+  ol.steps li{counter-increment:st;position:relative;padding:10px 0 10px 46px;border-top:1px solid rgba(0,0,0,0.1);font-weight:500;font-size:0.96rem;color:var(--body);}
+  ol.steps li::before{content:counter(st);position:absolute;left:0;top:9px;width:30px;height:30px;border-radius:50%;background:var(--ink);color:var(--gold);font-weight:800;font-size:0.9rem;display:flex;align-items:center;justify-content:center;}
+  ol.steps li b{color:var(--ink);}
+  ol.steps a{font-weight:700;color:var(--ink);border-bottom:2px solid var(--gold-dk);}
+  .done-strip{max-width:820px;margin:0 auto 44px;padding:14px 20px;border-radius:8px;background:#E8F5E9;border-left:5px solid #2E7D32;font-size:0.93rem;font-weight:500;color:var(--body);}
+  .done-strip b{color:#1B5E20;}
+  .done-strip h3{font-weight:800;font-size:1.25rem;color:#1B5E20;margin-bottom:4px;}
+  .done-strip p{margin:0;}
+  .moreinfo{max-width:820px;margin:0 auto 36px;padding:22px 26px;border-radius:10px;background:#EEF4FB;border:1px solid #BBD3EE;border-left:6px solid #1F5FA8;box-shadow:0 2px 10px rgba(0,0,0,0.05);}
+  .moreinfo .tag{display:inline-block;font-size:0.72rem;font-weight:800;letter-spacing:0.08em;text-transform:uppercase;background:#1F5FA8;color:#fff;padding:4px 10px;border-radius:4px;margin-bottom:10px;}
+  .moreinfo h3{font-weight:800;font-size:1.2rem;margin-bottom:8px;}
+  .moreinfo p{font-weight:500;font-size:0.95rem;color:var(--body);margin-bottom:10px;}
+  .moreinfo ul{margin:0 0 14px;padding-left:22px;}
+  .moreinfo li{font-weight:600;color:var(--ink);margin:5px 0;}
+  .moreinfo li::marker{color:#1F5FA8;}
+  .moreinfo a{font-weight:700;color:var(--ink);border-bottom:2px solid #1F5FA8;}
+  .moreinfo .apply-btn{border-bottom:0;}
+  .done-strip a{font-weight:700;color:var(--ink);border-bottom:2px solid #2E7D32;}
+  .path .plink{margin-top:auto;font-weight:700;font-size:0.92rem;color:var(--ink);border-bottom:2px solid var(--gold);}
+  .path .apply-btn{margin-top:auto;}
+  .paths-lead{max-width:820px;margin:0 auto 14px;text-align:center;font-weight:700;font-size:0.85rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--gold-dk);}
+  @media(max-width:640px){.paths{grid-template-columns:1fr;}}
 
   .ph-block{max-width:820px;margin:0 auto 20px;background:var(--white);border:2px dashed var(--gray-2);border-radius:10px;padding:32px;text-align:center;}
   .ph-block .ph-icon{width:40px;height:40px;border-radius:50%;background:var(--gray);color:var(--gold-dk);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem;margin:0 auto 14px;}
@@ -122,6 +162,8 @@
 </head>
 <body>
 
+
+
 <header class="masthead">
   <div class="mast-inner">
     <a href="index.html" class="brand" style="cursor:pointer;">
@@ -146,35 +188,48 @@
 
 <section class="sec">
   <div class="wrap">
-    <div class="status" style="margin-bottom:28px;">
-      <span class="dot"></span>
-      <div>
-        <h3>2027&ndash;28 admission &mdash; incoming freshman class</h3>
-        <p>Your application path depends on where your student attends school now. Collect the documents listed below, then complete the online application. <a class="apply-link" href="#application" style="font-weight:700;border-bottom:2px solid var(--gold);">Go to the application</a></p>
-      </div>
+    <div class="done-strip" style="margin-bottom:36px;">
+      <h3>&#10003; Letters sent &middot; December 10, 2026</h3>
+      <p>On December 10, recommendation letters were emailed to <b>feeder-school students who live in the SHHS attendance area</b>. These families do not need to apply. <a href="#attendance-area">Details and missing emails</a></p>
+    </div>
+    <div class="moreinfo" id="more-info">
+      <span class="tag">Attendance-area students asked for more information</span>
+      <h3>Did you get an email asking for updated grades and iReady scores?</h3>
+      <p>For some attendance-area students, we didn&rsquo;t have enough information to make a recommendation yet. If Mr. Rosenkranz emailed you asking for more information, please complete the application below and upload:</p>
+      <ul>
+        <li>Fall semester 8th grade grades (semester report card)</li>
+        <li>Winter 2026&ndash;2027 iReady scores</li>
+      </ul>
+      <p>Questions? Email <a href="mailto:srosenkranz@fjuhsd.org">srosenkranz@fjuhsd.org</a>.</p>
+      <a class="apply-btn" href="#application">Go to the application</a>
     </div>
 
-    <div class="notice" id="attendance-area">
-      <span class="tag">Feeder-school students in the SHHS attendance area</span>
-      <h3>No application needed &mdash; if <u>both</u> of these are true</h3>
-      <ol class="both">
-        <li>Your student attends a feeder school in <b>Fullerton School District</b> or <b>Buena Park School District</b> (such as Fisler, Parks, Nicolas, Beatty, or Buena Park Middle School), <b>and</b></li>
-        <li>Your family lives within the <b>Sunny Hills High School attendance area</b> boundaries.</li>
-      </ol>
-      <p>For these students only, Sunny Hills is gathering all the information we need for admission directly from Fullerton School District or Buena Park School District. You do not need to complete the online application or upload report cards or test scores. We will send admission letters directly to families in December.</p>
-      <p><b>If only one is true, or neither is,</b> you must apply using the steps below.</p>
-      <p><b>Not sure if you live in the attendance area?</b> <a href="https://locator.pea.powerschool.com/?StudyID=205959" target="_blank" rel="noopener">Check your address with the school locator</a>.</p>
-      <div class="appeal">
-        <p><b>Appeal process.</b> There will also be an appeal process for students who want to take the SHHS Pre-IB pathway. Questions? Email the IB Coordinator at <a href="mailto:srosenkranz@fjuhsd.org?subject=Pre-IB%2FHonors%20Question%20(SHHS%20Attendance%20Area)">srosenkranz@fjuhsd.org</a>.</p>
+    <div class="paths-lead">2027&ndash;28 admission &middot; Next steps for all other students</div>
+      <div class="path todo nextsteps">
+        <span class="ptag">All other students</span>
+        <h3>Apply online for Pre-IB/Honors</h3>
+        <p>Students in any of these groups must complete the application:</p>
+        <ul class="groups">
+          <li><b>Feeder-school students who do not live in the SHHS attendance area</b></li>
+          <li><b>FJUHSD open enrollment students who live outside the SHHS attendance area:</b> students from the FJUHSD feeder districts, which are Fullerton School District (FSD), Buena Park School District (BPSD), La Habra City School District (LHCSD), and Lowell Joint School District (LJSD)</li>
+          <li><b>Home school, private school, and out-of-district students</b></li>
+        </ul>
+        <ol class="steps">
+          <li><b>Collect your documents:</b> the latest 8th grade report card and 7th grade CAASPP (SBAC) scores, as PDF, JPG, PNG, or DOC files. <a href="#documents">Details</a></li>
+          <li><b>Complete the online application by your deadline:</b> January 21, 2027 for students at FJUHSD feeder-district schools. Private, home school, and out-of-district students apply by January 6 (for the January 9 test) or January 13 (for the January 16 test), 11:59 pm.</li>
+          <li><b>Private, home school, and out-of-district students</b> take the placement test on January 9 or January 16.</li>
+          <li><b>Watch your email</b> for a confirmation that we received your application, and later for your results.</li>
+        </ol>
+        <a class="apply-btn" href="#application">Go to the application</a>
       </div>
-    </div>
+
 
     <div class="dates">
       <div class="dcard">
         <h3>FJUHSD attendance-area public schools</h3>
         <div class="who">Schools in the BPSD, FSD, LHCSD, and LJSD districts</div>
         <ul>
-          <li><b>Attend an FSD or BPSD feeder school <u>and</u> live in the SHHS attendance area?</b> No application needed; letters are sent in December. <a href="#attendance-area" style="font-weight:700;border-bottom:2px solid var(--gold);">See the note above.</a></li>
+          <li><b>Attend an FSD or BPSD feeder school <u>and</u> live in the SHHS attendance area?</b> No application needed; recommendations have been emailed. <a href="#attendance-area" style="font-weight:700;border-bottom:2px solid var(--gold);">See the note at the bottom of this page.</a></li>
           <li><b>No test in January.</b> Submit your most recent iReady scores. We confirm them with your junior high or middle school.</li>
           <li><b>Application due:</b> January 21, 2027.</li>
           <li><b>Results:</b> Sent on a rolling schedule in December, January, and February, depending on when you submit the form.</li>
@@ -196,7 +251,7 @@
       <p>The SHHS Pre-IB/Honors admission process.</p>
     </div>
     <div class="elig">
-      <h3>Before you fill out the form, collect:</h3>
+      <h3 id="documents">Before you fill out the form, collect:</h3>
       <ul>
         <li>The latest report card from 8th grade. For most students, this is the quarter grade report, since semester grades may not be mailed until the end of January. Be prepared to submit a semester report card on request.</li>
         <li>CAASPP (SBAC) test scores from 7th grade. If your school does not offer the CAASPP, leave the scores blank and upload a copy of the report for the standardized test you did take, such as the Stanford 9.</li>
@@ -224,9 +279,25 @@
       <h2>SHHS Pre-IB/Honors Admission Application</h2>
       <p>Complete one application for each student.</p>
     </div>
-    <p class="app-reminder"><b>Reminder:</b> Do not complete this application if your student <b>both</b> attends a Fullerton School District or Buena Park School District feeder school (such as Fisler, Parks, Nicolas, Beatty, or Buena Park Middle School) <b>and</b> lives in the SHHS attendance area. We will send your admission letter in December. <a href="#attendance-area">See the note above.</a></p>
+    <p class="app-reminder"><b>Reminder:</b> Do not complete this application if your student <b>both</b> attends a Fullerton School District or Buena Park School District feeder school (such as Fisler, Parks, Nicolas, Beatty, or Buena Park Middle School) <b>and</b> lives in the SHHS attendance area. Your student&rsquo;s recommendation has already been emailed. <a href="#attendance-area">See the note below.</a></p>
     <div class="jot">
       <script type="text/javascript" src="https://www.jotform.com/jsform/262987191078168"></script>
+    </div>
+
+    <div class="notice" id="attendance-area" style="margin:44px auto 0;">
+      <span class="tag">Feeder-school students in the SHHS attendance area</span>
+      <h3>No application needed &mdash; if <u>both</u> of these are true</h3>
+      <ol class="both">
+        <li>Your student attends a feeder school in <b>Fullerton School District</b> or <b>Buena Park School District</b> (such as Fisler, Parks, Nicolas, Beatty, or Buena Park Middle School), <b>and</b></li>
+        <li>Your family lives within the <b>Sunny Hills High School attendance area</b> boundaries.</li>
+      </ol>
+      <p>For these students only, Sunny Hills gathered all the information we needed for admission directly from Fullerton School District or Buena Park School District. <b>Pre-IB/Honors recommendations for these students have been emailed to families.</b> You do not need to complete the online application or upload report cards or test scores.</p>
+      <p><b>Didn&rsquo;t receive an email?</b> Check your spam or junk folder, then email the IB Coordinator at <a href="mailto:srosenkranz@fjuhsd.org?subject=Pre-IB%2FHonors%20Recommendation%20Not%20Received">srosenkranz@fjuhsd.org</a>.</p>
+      <p><b>If only one is true, or neither is,</b> you must apply using the <a href="#application">application above</a>.</p>
+      <p><b>Not sure if you live in the attendance area?</b> <a href="https://locator.pea.powerschool.com/?StudyID=205959" target="_blank" rel="noopener">Check your address with the school locator</a>.</p>
+      <div class="appeal">
+        <p><b>Appeal process.</b> If you received an email from Mr. Rosenkranz asking for updated Fall semester grades and/or Winter iReady scores, please fill out the <a href="#application">application above</a>.</p>
+      </div>
     </div>
 
     <div class="contact">
